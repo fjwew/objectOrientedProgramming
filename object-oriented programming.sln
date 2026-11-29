@@ -75,6 +75,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "22-stlMap", "22-stlMap\22-s
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "dvoArray-homework", "dvoArray-homework\dvoArray-homework.vcxproj", "{321A2233-A323-4BF5-83CE-222DB6EBCC57}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "04-homework", "04-homework\04-homework.vcxproj", "{A98155F6-80D8-42F4-9375-4F3B310518B9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -371,6 +373,14 @@ Global
 		{321A2233-A323-4BF5-83CE-222DB6EBCC57}.Release|x64.Build.0 = Release|x64
 		{321A2233-A323-4BF5-83CE-222DB6EBCC57}.Release|x86.ActiveCfg = Release|Win32
 		{321A2233-A323-4BF5-83CE-222DB6EBCC57}.Release|x86.Build.0 = Release|Win32
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Debug|x64.ActiveCfg = Debug|x64
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Debug|x64.Build.0 = Debug|x64
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Debug|x86.ActiveCfg = Debug|Win32
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Debug|x86.Build.0 = Debug|Win32
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Release|x64.ActiveCfg = Release|x64
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Release|x64.Build.0 = Release|x64
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Release|x86.ActiveCfg = Release|Win32
+		{A98155F6-80D8-42F4-9375-4F3B310518B9}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
