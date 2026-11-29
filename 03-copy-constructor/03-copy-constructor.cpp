@@ -116,26 +116,64 @@ public:
 
     void removeBValue(long value)
     {
-        /*if (index > size || index < 0)
-        {
-            cout << "no index" << endl;
-            return;
-        }*/
-        long* temp{ new long[size - 1] };
+        int index(0);
+        bool bIndex = false;
         for (int i = 0; i < size; i++)
         {
-            temp[i] = arr[i];
-        }
-        for (int i = index; i < size; i++)
-        {
-            temp[i] = arr[i + 1];
+            if (arr[i] == value)
+            {
+                index = i;
+                bIndex = true;
+                break;
+            }
         }
 
-        this->size--;
-        delete[]arr;
-        arr = temp;
+        if (bIndex == false)
+        {
+            cout << "no element with this value was found" << endl;
+            return;
+        }
+        else
+        {
+            long* temp{ new long[size - 1] };
+            for (int i = 0; i < index; i++)
+            {
+                temp[i] = arr[i];
+            }
+            for (int i = index; i < size; i++)
+            {
+                temp[i] = arr[i + 1];
+            }
+
+            this->size--;
+            delete[]arr;
+            arr = temp;
+        }
 
     }
+
+    long findMin()
+    {
+        long value = arr[0];
+        for (int i = 1; i < size; i++)
+        {
+            if (arr[i] < value)
+                value = arr[i];
+        }
+        return value;
+    }
+
+    long findMax()
+    {
+        long value = arr[0];
+        for (int i = 1; i < size; i++)
+        {
+            if (arr[i] > value)
+                value = arr[i];
+        }
+        return value;
+    }
+
 };
 
 int main()
@@ -148,7 +186,12 @@ int main()
     arr.printArray();
     arr.addElements(5, 1);
     arr.printArray();
-    arr.removeBIndex(5);
+    arr.removeBIndex(1);
     arr.printArray();
+    arr.removeBValue(4);
+    arr.printArray();
+    cout << endl;
+    cout << "min element -> " << arr.findMin() << endl;
+    cout << "max element -> " << arr.findMax() << endl;
 }
 
